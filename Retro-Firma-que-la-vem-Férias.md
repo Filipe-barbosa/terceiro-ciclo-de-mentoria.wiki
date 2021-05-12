@@ -7,6 +7,7 @@ Data: 12/05/2021
 
 ### Melhorar
 - Agendamento com as tarefas da sprint 
+- acompanhar mais a board
 
 
 ### Adicionar
