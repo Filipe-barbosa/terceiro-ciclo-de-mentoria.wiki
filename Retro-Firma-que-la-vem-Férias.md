@@ -6,7 +6,7 @@ Data: 12/05/2021
 - Alinhamento com o mentor
 
 ### Melhorar
-- Agendamento com as tarefas da spront 
+- Agendamento com as tarefas da sprint 
 
 
 ### Adicionar
@@ -15,5 +15,4 @@ Data: 12/05/2021
 ## Comentários Gerais 
 
 - A board representou melhor, e as tarefas foram melhor desempenhadas 
-- Estou um pouco mais seguro no trabalho conseguindo desembolar mais um pouco. 
-##  esta sim sendo um periodo de muito aprendizado embora a board nao ilustre isso hehehehehehehe 
+- Estou um pouco mais seguro no trabalho conseguindo desembolar mais  e pedir ajudas mais pontuais. 
