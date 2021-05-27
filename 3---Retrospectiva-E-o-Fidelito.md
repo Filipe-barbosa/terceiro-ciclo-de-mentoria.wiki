@@ -6,7 +6,7 @@ Data: 27/05/2021
 - Alinhamento com o mentor
 
 ### Melhorar
-- 
+- Agendamento com as tarefas da sprint
 - 
 
 
